@@ -25,7 +25,7 @@ on:
         required: false
         default: ""
   push:
-    branches: [ theettam-2.7, theettam-2.7-lts176 ]
+    branches: [ theettam-2.8, theettam-2.8-lts176 ]
     paths-ignore: [ '**/*.md', 'docs/**', 'assets/**' ]
 
 concurrency:
@@ -36,7 +36,7 @@ permissions:
   contents: write
 
 env:
-  THEETTAM_VERSION: "2.7"
+  THEETTAM_VERSION: "2.8"
   KBUILD_BUILD_USER: build
   KBUILD_BUILD_HOST: localhost
   # Neutron clang 23.0.0git build 30062026 (what every boot-tested release used).
