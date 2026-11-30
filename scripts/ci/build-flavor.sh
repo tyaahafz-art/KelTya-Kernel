@@ -171,6 +171,7 @@ fi
 # ---- 4. configure ------------------------------------------------------------------------
 C=./scripts/config
 make -s -j"$JOBS" O="$OUT" gki_defconfig
+CFG="$OUT/.config"
 
 # Apply POCO F6 / peridot device config
 scripts/kconfig/merge_config.sh -m -O "$OUT" "$CFG" arch/arm64/configs/vendor/peridot_GKI.config
