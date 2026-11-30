@@ -175,7 +175,6 @@ CFG="$OUT/.config"
 
 # Apply POCO F6 / peridot device config
 scripts/kconfig/merge_config.sh -m -O "$OUT" "$CFG" arch/arm64/configs/vendor/peridot_GKI.config
-CFG="$OUT/.config"
 if [ "$ROOT_ENGINE" != none ]; then $C --file "$CFG" -e KSU; fi
 if [ "$KPM" = 1 ]; then
   grep -rqE '^\s*config KPM\s*$' --include=Kconfig . || die "CONFIG_KPM is not a Kconfig symbol in this tree"
